@@ -8,11 +8,13 @@ title-prefix: Bloomington Mesh
 pagetitle: Welcome
 
 ---
-::: {style="text-align: center; color: #990000;"}
+
+:::{style="text-align: center; color: #990000;"}
 # Bloomington Mesh
 _Locals meshing together in Bloomington, IN._
-<hr>
 :::
+<hr>
+
 # Welcome!
 
 If you live near Bloomington Indiana and want to join a local mesh network, we would love to have you!
@@ -33,7 +35,7 @@ We have primarily organized on Signal, a secure and privacy-respecting messaging
     const closeButton = document.getElementById("signal-modal-close");
     const signalLink = document.getElementById("signal-link");
     const siteKey = "0x4AAAAAAGBR6mXm29ZVZeW1";
-    const encodedSignalLink = "aHR0cHM6Ly9zaWduYWwuZ3JvdXAvI0NqUUtJTnl5b2x4TEVQUWpOLUdWRTVTVTAwdVNUQXpDMVpQNTFxR1kxay1sWUk5dUVoQnN3RHJ6VXExVlJGd0ZEVEQtdHFyZw==";
+    const encodedSignalLink = "aHR0cHM6Ly9zaWduYWwuZ3JvdXAvI0NqUUtJTnl5b2x4TEVQUWpOLUdWRTVTVTAwdVNUQXpDMVpQNTFxR1kxay1sWUk5dUVoRFYyejZJN3NoYkN2dlBxRXlrTUZ5SAo=";
     const decodedSignalLink = window.atob(encodedSignalLink);
     let turnstileWidgetId = null;
 
@@ -111,7 +113,9 @@ We have primarily organized on Signal, a secure and privacy-respecting messaging
 
 **To cut down on spam, we ask that you introduce yourself within 24 hours of joining**. A simple "Hi, I'm _[name]_, I work in _[industry/profession]_, and I'm interested in mesh networking!" is sufficient. 
 
-If we don't hear from you, you will be removed from the group. When joining, please use a name we can recognize, though it doesn't have to be your full name. _(Please don't use `.exd`, for example!)_ We look forward to meeting you!
+If we don't hear from you, you will be removed from the group. When joining, please use a name we can recognize, though it doesn't have to be your full name. _(Please don't use `.exd`, for example!)_. If your profile picture is on the questionable side, we will message you privately to verify your interest in the meshing with us.
+
+We look forward to meeting you!
 
 # What is Meshcore?
 
